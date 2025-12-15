@@ -1,0 +1,26 @@
+body {
+  font-family: outfitreg;
+}
+.cardContent,
+.btnAction {
+  transition: all 0.5s !important;
+  cursor: pointer;
+}
+.cardContent:hover {
+  padding-inline-start: 30px !important;
+}
+.btnAction:hover {
+  background-color: cyan !important;
+  scale: 1.1;
+}
+
+@font-face {
+  font-family: Outfit;
+  src: url("/public/fonts/Outfit-SemiBold.ttf");
+  font-weight: 700;
+}
+@font-face {
+  font-family: Outfit;
+  src: url("../public/fonts/Outfit-Regular.ttf");
+  font-weight: 400;
+}
